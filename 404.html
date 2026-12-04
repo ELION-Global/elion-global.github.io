@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ELION</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://elion-global.github.io/elion-web/">
+</head>
+<body>
+<p><a href="https://elion-global.github.io/elion-web/">Go to ELION</a></p>
+<script>
+  // Old or mistyped links under the root (for example /sky) land on the matching ELION page.
+  var path = location.pathname.replace(/^\/+/, '');
+  location.replace("https://elion-global.github.io/elion-web/" + (path.indexOf('elion-web') === 0 ? '' : path) + location.search + location.hash);
+</script>
+</body>
+</html>
