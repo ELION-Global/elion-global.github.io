@@ -1,0 +1,64 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "group",
+    "role": "steward",
+    "name": "ELION",
+    "email": "elion.global@gmail.com",
+    "description": "ELION is a volunteer engineering community working on peaceful space engineering that anyone can check. It is not a registered organisation; any funds would be received and accounted for by its maintainer as an individual.",
+    "webpageUrl": {
+      "url": "https://elion-global.github.io/elion-web/"
+    }
+  },
+  "projects": [
+    {
+      "guid": "sgp4-verification-harness",
+      "name": "SGP4 verification harness",
+      "description": "A harness for checking SGP4 satellite-propagation builds and ports against the official AIAA 2006-6753 verification set. It documents and handles three traps in that set (a satellite listed twice, a case built to expose the Lyddane/AcTan quadrant bug, and a duplicate ephemeris hidden in one line of the MATLAB reference file) that otherwise produce false failures or hide real ones. Runs on Linux and Windows.",
+      "webpageUrl": {
+        "url": "https://elion-global.github.io/elion-web/verification"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/ELION-Global/skybridge",
+        "wellKnown": "https://github.com/ELION-Global/skybridge/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "astrodynamics",
+        "satellites",
+        "sgp4",
+        "verification",
+        "testing",
+        "aerospace"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank",
+        "type": "bank",
+        "address": "",
+        "description": "Direct bank transfer to the maintainer. Please e-mail for details."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "maintenance-yearly",
+        "status": "active",
+        "name": "Harness maintenance and conformance testing",
+        "description": "Maintainer time to keep the harness current, extend it to other SGP4 implementations and respond to issues.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "bank"
+        ]
+      }
+    ],
+    "history": []
+  }
+}
