@@ -15,7 +15,7 @@
     {
       "guid": "sgp4-verification-harness",
       "name": "SGP4 verification harness",
-      "description": "A harness for checking SGP4 satellite-propagation builds and ports against the official AIAA 2006-6753 verification set. It documents and handles three traps in that set (a satellite listed twice, a case built to expose the Lyddane/AcTan quadrant bug, and a duplicate ephemeris hidden in one line of the MATLAB reference file) that otherwise produce false failures or hide real ones. Runs on Linux and Windows.",
+      "description": "A harness for checking SGP4 satellite-propagation builds and ports against the official AIAA 2006-6753 verification set. It documents and handles five traps in that set, among them reference files that follow two different operation modes, 0.96 km apart at one satellite, without saying so. Any library can be tested with a small adapter, and CI decides the result. Runs on Linux and Windows.",
       "webpageUrl": {
         "url": "https://elion-global.github.io/elion-web/verification"
       },
